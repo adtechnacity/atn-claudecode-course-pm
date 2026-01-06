@@ -1,0 +1,13 @@
+test_name,variant,users,conversions,conversion_rate,revenue,roas,confidence_level,status
+Dashboard Redesign,Control (Old),15234,892,5.85%,133800,2.95,baseline,Running
+Dashboard Redesign,Variant A (New Layout),15456,1021,6.61%,158255,3.48,94%,Running
+Dashboard Redesign,Variant B (New + Quick Actions),15102,1058,7.01%,169280,3.71,97%,Winner
+Creative Format Test,Control (Static Image),8500,425,5.00%,55250,3.25,baseline,Running
+Creative Format Test,Variant A (Carousel),8620,474,5.50%,63990,3.71,88%,Running
+Creative Format Test,Variant B (Video),8445,507,6.00%,71484,4.24,96%,Winner
+Landing Page CTA,Control (Learn More),12000,480,4.00%,57600,2.88,baseline,Running
+Landing Page CTA,Variant A (Get Started),11850,521,4.40%,66683,3.36,91%,Running
+Landing Page CTA,Variant B (Start Free Trial),12100,556,4.60%,73392,3.63,93%,Running
+Audience Targeting,Control (Broad),20000,600,3.00%,72000,2.40,baseline,Running
+Audience Targeting,Variant A (Lookalike 1%),19500,683,3.50%,88790,3.04,95%,Running
+Audience Targeting,Variant B (Lookalike 3%),20200,606,3.00%,75348,2.49,52%,No Difference

@@ -1,0 +1,17 @@
+week,platform,campaign_name,spend,revenue,conversions,roas,cpa,status
+Week 49,Meta,Prospecting - Lookalike,28500,99750,712,3.50,40.03,Active
+Week 49,Meta,Retargeting - Cart Abandoners,18200,91000,650,5.00,28.00,Active
+Week 49,Meta,Prospecting - Interest Based,22300,62440,446,2.80,50.00,Needs Review
+Week 49,Google Search,Brand Terms,12500,62500,521,5.00,24.00,Active
+Week 49,Google Search,Non-Brand - Category,35000,105000,875,3.00,40.00,Active
+Week 49,Google Search,Non-Brand - Competitor,18500,46250,370,2.50,50.00,Needs Review
+Week 49,DV360,Programmatic - Prospecting,45000,112500,750,2.50,60.00,Needs Review
+Week 49,DV360,Programmatic - Retargeting,33000,105600,660,3.20,50.00,Active
+Week 48,Meta,Prospecting - Lookalike,27000,94500,675,3.50,40.00,Completed
+Week 48,Meta,Retargeting - Cart Abandoners,17500,87500,625,5.00,28.00,Completed
+Week 48,Meta,Prospecting - Interest Based,24000,76800,480,3.20,50.00,Completed
+Week 48,Google Search,Brand Terms,12000,60000,500,5.00,24.00,Completed
+Week 48,Google Search,Non-Brand - Category,32000,102400,800,3.20,40.00,Completed
+Week 48,Google Search,Non-Brand - Competitor,16000,44800,320,2.80,50.00,Completed
+Week 48,DV360,Programmatic - Prospecting,42000,117600,700,2.80,60.00,Completed
+Week 48,DV360,Programmatic - Retargeting,30000,99000,600,3.30,50.00,Completed

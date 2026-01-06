@@ -1,0 +1,26 @@
+# Local Claude settings
+.claude/settings.local.json
+.claude/*.local.*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Student outputs (created during course)
+outputs/*
+!outputs/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
